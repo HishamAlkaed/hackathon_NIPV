@@ -22,6 +22,7 @@ from .ResidentBasedLotSelector import (
     ResidentDensitySelector,
 )
 from .assign_residents import assign_residents_to_parking_lots
+from .HierarchicalSelector import HierarchicalSelector
 
 
 # --------------------------------------------------------------------------------------
@@ -34,6 +35,7 @@ STRATEGY_REGISTRY = {
     "MinAvgDistanceSelector": MinAvgDistanceSelector,
     "MinMaxDistanceSelector": MinMaxDistanceSelector,
     "ClusteringSelector": ClusteringSelector,
+    "HierarchicalSelector": HierarchicalSelector,
 }
 
 
