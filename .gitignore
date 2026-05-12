@@ -7,3 +7,10 @@ reports/*
 notebooks/cache/
 
 !**/.gitkeep
+*.log
+*.pyc
+*.csv
+*.geojson
+*.md
+*.json
+*.gpkg
